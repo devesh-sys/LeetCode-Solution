@@ -8,7 +8,7 @@ class Solution {
                 min = Math.min(nums[j], min);
                 max = Math.max(nums[j], max);
 
-                sum += (long) max - min;
+                sum += max - min;
 
             }
         }
